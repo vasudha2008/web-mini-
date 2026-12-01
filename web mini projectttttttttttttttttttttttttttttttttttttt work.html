@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>South India Travel and Tourism</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #050510;
+            color: white;
+        }
+
+        header {
+            background: #080820;
+            text-align: center;
+            padding: 30px;
+            box-shadow: 0 0 15px #00ffff;
+        }
+
+        header h1 {
+            color: #00ffff;
+            font-size: 38px;
+            text-shadow: 0 0 15px #00ffff;
+        }
+
+        header p {
+            color: #39ff14;
+            margin-top: 12px;
+        }
+
+        nav {
+            background: #111122;
+            text-align: center;
+            padding: 18px;
+            box-shadow: 0 0 15px #ff00ff;
+        }
+
+        nav a {
+            display: inline-block;
+            color: #00ffff;
+            text-decoration: none;
+            padding: 12px 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff00ff;
+            text-shadow: 0 0 10px #ff00ff;
+        }
+
+        .hero {
+            background:
+                linear-gradient(#0009, #0009),
+                url("https://images.unsplash.com/photo-1792768256289-8cc0d557f899?w=1600");
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            padding: 140px 20px;
+        }
+
+        .hero h2 {
+            color: #39ff14;
+            font-size: 45px;
+            text-shadow: 0 0 15px #39ff14;
+        }
+
+        .hero p {
+            color: white;
+            font-size: 20px;
+            margin: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ff00ff;
+            color: white;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 25px;
+            box-shadow: 0 0 15px #ff00ff;
+        }
+
+        .btn:hover {
+            background: #00ffff;
+            color: black;
+            box-shadow: 0 0 20px #00ffff;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #00ffff;
+            margin-bottom: 30px;
+            font-size: 30px;
+            text-shadow: 0 0 10px #00ffff;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .card {
+            background: #101025;
+            width: 260px;
+            padding: 15px;
+            border: 2px solid #00ffff;
+            border-radius: 15px;
+            box-shadow: 0 0 12px #00ffff;
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #ff00ff;
+            box-shadow: 0 0 25px #ff00ff;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: #39ff14;
+            margin: 15px;
+            text-shadow: 0 0 8px #39ff14;
+        }
+
+        .card p {
+            color: white;
+            line-height: 1.6;
+        }
+
+        .card a {
+            display: inline-block;
+            color: #00ffff;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+
+        #about, #food {
+            background: #101025;
+        }
+
+        #about p, #food p {
+            color: #00ffff;
+            line-height: 1.9;
+            max-width: 850px;
+            margin: auto;
+        }
+
+        #contact {
+            background: #080820;
+        }
+
+        #contact p {
+            color: #39ff14;
+            margin: 15px;
+        }
+
+        footer {
+            background: black;
+            color: #ff00ff;
+            text-align: center;
+            padding: 22px;
+            box-shadow: 0 0 15px #ff00ff;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: block;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+
+            .card {
+                width: 90%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>EXPLORE SOUTH INDIA</h1>
+        <p>Discover Beautiful Places, Nature and Culture</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#places">Destinations</a>
+        <a href="#about">About</a>
+        <a href="#food">Food</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h2>Welcome to South India</h2>
+        <p>Explore Nature, Temples, Beaches and Traditions</p>
+        <a href="#places" class="btn">Explore Now</a>
+    </section>
+
+    <section id="places">
+
+        <h2>POPULAR DESTINATIONS</h2>
+
+        <div class="container">
+
+            <!-- Kerala -->
+            <div class="card">
+                <img
+                src="https://images.unsplash.com/photo-1792768256289-8cc0d557f899?w=800"
+                alt="Kerala Houseboat">
+
+                <h3>KERALA</h3>
+                <p>
+                    Explore Alleppey backwaters,
+                    beautiful houseboats and green landscapes.
+                </p>
+                <a href="https://www.keralatourism.org/" target="_blank">
+                    Explore Kerala
+                </a>
+            </div>
+
+            <!-- Karnataka -->
+            <div class="card">
+                <img
+                src="https://images.unsplash.com/photo-1580294647332-8a399cd9ed45?w=800"
+                alt="Mysore Palace">
+
+                <h3>KARNATAKA</h3>
+                <p>
+                    Visit the beautiful Mysore Palace
+                    and explore Karnataka's heritage.
+                </p>
+                <a href="https://www.karnatakatourism.org/" target="_blank">
+                    Explore Karnataka
+                </a>
+            </div>
+
+            <!-- Tamil Nadu -->
+            <div class="card">
+                <img
+                src="https://images.unsplash.com/photo-1692173248120-59547c3d4653?w=800"
+                alt="Meenakshi Amman Temple">
+
+                <h3>TAMIL NADU</h3>
+                <p>
+                    Discover Meenakshi Amman Temple
+                    and ancient Tamil culture.
+                </p>
+                <a href="https://www.tamilnadutourism.tn.gov.in/" target="_blank">
+                    Explore Tamil Nadu
+                </a>
+            </div>
+
+            <!-- Andhra Pradesh -->
+            <div class="card">
+                <img
+                src="https://images.unsplash.com/photo-1741004437852-b5364488b628?w=800"
+                alt="Tirumala Temple">
+
+                <h3>ANDHRA PRADESH</h3>
+                <p>
+                    Visit Tirumala Temple, beautiful beaches
+                    and amazing waterfalls.
+                </p>
+                <a href="https://tourism.ap.gov.in/" target="_blank">
+                    Explore Andhra Pradesh
+                </a>
+            </div>
+
+            <!-- Telangana -->
+            <div class="card">
+                <img
+                src="https://images.unsplash.com/photo-1750834115164-8c2658f18dd0?w=800"
+                alt="Charminar Hyderabad">
+
+                <h3>TELANGANA</h3>
+                <p>
+                    Explore Charminar, Hyderabad
+                    and historical attractions.
+                </p>
+                <a href="https://tourism.telangana.gov.in/" target="_blank">
+                    Explore Telangana
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about">
+
+        <h2>ABOUT SOUTH INDIA</h2>
+
+        <p>
+            South India is one of the most beautiful regions
+            of India. It is famous for its ancient temples,
+            beautiful beaches, green mountains, waterfalls,
+            historical monuments, festivals and traditions.
+            The five major states are Kerala, Karnataka,
+            Tamil Nadu, Andhra Pradesh and Telangana.
+            South India offers wonderful experiences
+            for every traveller.
+        </p>
+
+    </section>
+
+    <section id="food">
+
+        <h2>FAMOUS SOUTH INDIAN FOOD</h2>
+
+        <p>
+            IDLI | DOSA | SAMBAR | BIRYANI |
+            PUTTU | APPAM | PONGAL | VADA
+        </p>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>CONTACT US</h2>
+
+        <p>Email: southindiatravel@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>Location: South India, India</p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 South India Tourism | Explore and Enjoy</p>
+    </footer>
+
+</body>
+</html>
